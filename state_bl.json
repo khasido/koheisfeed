@@ -1,20 +1,14 @@
 {
   "items": {
     "317326": {
-      "next_ep_date": "Dec 03, 2026",
-      "next_ep_number": 17,
+      "next_ep_date": "Dec 06, 2026",
+      "next_ep_number": 18,
       "status": "ongoing",
       "discord_message_id": null
     },
     "330370": {
       "next_ep_date": "Dec 08, 2026",
       "next_ep_number": 8,
-      "status": "ongoing",
-      "discord_message_id": null
-    },
-    "306609": {
-      "next_ep_date": "Dec 07, 2026",
-      "next_ep_number": 3,
       "status": "ongoing",
       "discord_message_id": null
     },
@@ -33,6 +27,18 @@
     "312580": {
       "next_ep_date": "Dec 05, 2026",
       "next_ep_number": 2,
+      "status": "ongoing",
+      "discord_message_id": null
+    },
+    "239384": {
+      "next_ep_date": "Dec 09, 2026",
+      "next_ep_number": 9,
+      "status": "ongoing",
+      "discord_message_id": null
+    },
+    "312585": {
+      "next_ep_date": "Dec 04, 2026",
+      "next_ep_number": 12,
       "status": "ongoing",
       "discord_message_id": null
     }
