@@ -23,6 +23,12 @@
       "next_ep_number": 4,
       "status": "ongoing",
       "discord_message_id": null
+    },
+    "319022": {
+      "next_ep_date": "Dec 17, 2026",
+      "next_ep_number": 4,
+      "status": "ongoing",
+      "discord_message_id": null
     }
   }
 }
