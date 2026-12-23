@@ -30,12 +30,6 @@
       "status": "ongoing",
       "discord_message_id": null
     },
-    "332512": {
-      "next_ep_date": "Dec 25, 2026",
-      "next_ep_number": 3,
-      "status": "ongoing",
-      "discord_message_id": null
-    },
     "306622": {
       "next_ep_date": "Dec 27, 2026",
       "next_ep_number": 2,
@@ -45,6 +39,12 @@
     "319022": {
       "next_ep_date": "Dec 24, 2026",
       "next_ep_number": 6,
+      "status": "ongoing",
+      "discord_message_id": null
+    },
+    "306583": {
+      "next_ep_date": "Dec 26, 2026",
+      "next_ep_number": 2,
       "status": "ongoing",
       "discord_message_id": null
     }
