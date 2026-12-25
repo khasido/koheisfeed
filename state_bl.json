@@ -1,3 +1,16 @@
 {
-  "items": {}
+  "items": {
+    "305156": {
+      "next_ep_date": "Jan 07, 2027",
+      "next_ep_number": 3,
+      "status": "ongoing",
+      "discord_message_id": null
+    },
+    "325519": {
+      "next_ep_date": "Dec 30, 2026",
+      "next_ep_number": 7,
+      "status": "ongoing",
+      "discord_message_id": null
+    }
+  }
 }
